@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hali - RevoU</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="https://storage.googleapis.com/danacita-website-v3-prd/website_v3/images/Revou-alasan.original.png" alt="Logo" class="logo">
+    <nav>
+      <button>Home</button>
+      <button>Our Profile</button>
+      <button>Portofolio</button>
+      <button>Message Us</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="welcome-text">
+      <h1 id="judul">Hi Hali Alexander Tjhoea, Welcome To Website</h1>
+      <p id="subjudul">Ini adalah website latihan pertama saya</p>
+    </section>
+
+    <section class="headquarter">
+      <h3 class="headquarter-title">Our Headquarter</h3>
+      <div class="locations">
+        <div class="location-item">
+          <div class="circle"></div>
+          <div>Jakarta</div>
+        </div>
+        <div class="location-item">
+          <div class="circle"></div>
+          <div>Bandung</div>
+        </div>
+        <div class="location-item">
+          <div class="circle"></div>
+          <div>Surabaya</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="message-us">
+      <h3 class="message-title">Message Us</h3>
+      <div class="message-container">
+        <form id="messageForm">
+          <div class="form-row">
+            <label for="nama">Nama :</label>
+            <input id="nama" type="text" placeholder="Nama">
+          </div>
+          <div class="form-row">
+            <label for="tglLahir">Tanggal Lahir :</label>
+            <input id="tglLahir" type="date">
+          </div>
+          <div class="form-row">
+            <label>Jenis Kelamin :</label>
+            <div class="gender-options">
+              <label><input type="radio" name="gender" value="Laki-Laki"> Laki-Laki</label>
+              <label><input type="radio" name="gender" value="Perempuan"> Perempuan</label>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="pesan">Pesan :</label>
+            <textarea id="pesan" placeholder="Pesan"></textarea>
+          </div>
+          <button type="submit">Submit</button>
+        </form>
+
+        <div class="box-empty" id="outputBox">
+          <p><strong>Current time :</strong> <span id="currentTime"></span></p>
+          <p><strong>Nama :</strong> <span id="outNama"></span></p>
+          <p><strong>Tanggal Lahir :</strong> <span id="outTgl"></span></p>
+          <p><strong>Jenis Kelamin :</strong> <span id="outGender"></span></p>
+          <p><strong>Pesan :</strong> <span id="outPesan"></span></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="wave"></div>
+
+  <footer>
+    Created By RevoU
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
